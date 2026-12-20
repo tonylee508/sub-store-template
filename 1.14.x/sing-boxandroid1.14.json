@@ -51,6 +51,14 @@
       }
     ],
     "rules": [
+        {
+         "domain_suffix": [
+            "apple.com",
+             "icloud.com",
+            "sidestore.io"
+         ],
+         "server": "ali"
+     },      
       {
         "domain": [
           "scp-store.lightingdesignh.dpdns.org"
@@ -561,6 +569,12 @@
         ],
         "action": "hijack-dns"
       },
+      {
+            "domain_suffix": [
+            "sidestore.io"
+        ],
+        "outbound": "DIRECT"
+            },
       {
         "rule_set": "private_domain",
         "outbound": "DIRECT"
