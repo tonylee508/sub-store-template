@@ -55,7 +55,8 @@
          "domain_suffix": [
             "apple.com",
              "icloud.com",
-            "sidestore.io"
+            "sidestore.io",
+           "jkcoxson.com"
          ],
          "server": "ali"
      },      
@@ -571,7 +572,8 @@
       },
       {
             "domain_suffix": [
-            "sidestore.io"
+            "sidestore.io",
+            "jkcoxson.com"
         ],
         "outbound": "PROXY"
             },
