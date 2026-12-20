@@ -573,7 +573,7 @@
             "domain_suffix": [
             "sidestore.io"
         ],
-        "outbound": "DIRECT"
+        "outbound": "PROXY"
             },
       {
         "rule_set": "private_domain",
