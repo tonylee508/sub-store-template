@@ -29,7 +29,7 @@
         "inet6_range": "fc00::/18"
       },
       {
-        "type": "h3",
+        "type": "https",
         "tag": "cfDNS",
         "detour": "OpenAI",
         "server": "1.1.1.1"
@@ -45,7 +45,7 @@
         "server": "8.8.8.8"
       },
       {
-        "type": "h3",
+        "type": "https",
         "tag": "ali",
         "server": "223.5.5.5"
       }
