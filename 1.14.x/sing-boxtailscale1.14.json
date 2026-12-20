@@ -37,7 +37,7 @@
         "endpoint": "ts-ep"
       },
       {
-        "type": "h3",
+        "type": "https",
         "tag": "cfDNS",
         "detour": "OpenAI",
         "server": "1.1.1.1"
@@ -53,12 +53,27 @@
         "server": "8.8.8.8"
       },
       {
-        "type": "h3",
+        "type": "https",
         "tag": "ali",
         "server": "223.5.5.5"
       }
     ],
     "rules": [
+             {
+         "domain_suffix": [
+          "apple.com",
+          "icloud.com",
+          "sidestore.io",
+          "jkcoxson.com"
+         ],
+         "server": "ali"
+     },      
+      {
+        "domain": [
+          "scp-store.lightingdesignh.dpdns.org"
+        ],
+        "server": "local"
+      },
       {
         "domain_suffix": [
           "ts.net"
@@ -589,6 +604,13 @@
         "action": "hijack-dns"
       },
       {
+            "domain_suffix": [
+            "sidestore.io",
+            "jkcoxson.com"
+        ],
+        "outbound": "PROXY"
+      },
+      {
         "rule_set": "private_domain",
         "outbound": "DIRECT"
       },
@@ -630,6 +652,10 @@
       },
       {
         "rule_set": "twitter_domain",
+        "outbound": "TWITTER"
+      },
+      {
+        "rule_set": ["twitter_ip"],
         "outbound": "TWITTER"
       },
       {
@@ -838,6 +864,11 @@
         "type": "remote",
         "tag": "twitter_domain",
         "url": "https://ghproxy.net/https://raw.githubusercontent.com/senshinya/singbox_ruleset/main/rule/Twitter/Twitter.srs"
+      },
+      {
+        "type": "remote",
+        "tag": "twitter_ip",
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo-lite/geoip/twitter.srs"
       },
       {
         "type": "remote",
