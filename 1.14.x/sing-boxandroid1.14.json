@@ -622,6 +622,10 @@
         "outbound": "TWITTER"
       },
       {
+        "rule_set": ["twitter_ip"],
+        "outbound": "TWITTER"
+      },
+      {
         "rule_set": "tiktok_domain",
         "outbound": "TikTok"
       },
@@ -832,6 +836,11 @@
         "type": "remote",
         "tag": "tiktok_domain",
         "url": "https://fastly.jsdelivr.net/gh/senshinya/singbox_ruleset@main/rule/TikTok/TikTok.srs"
+      },
+      {
+        "type": "remote",
+        "tag": "twitter_ip",
+        "url": "https://ghproxy.net/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo-lite/geoip/twitter.srs"
       },
       {
         "type": "remote",
