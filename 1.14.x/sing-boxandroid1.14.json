@@ -32,7 +32,8 @@
         "type": "https",
         "tag": "cfDNS",
         "detour": "OpenAI",
-        "server": "1.1.1.1"
+        "server": "1.1.1.1",
+        "tls":{"server_name":"cloudflare-dns.com"}
       },
       {
         "type": "local",
@@ -42,7 +43,8 @@
         "type": "https",
         "tag": "googleDNS",
         "detour": "PROXY",
-        "server": "8.8.8.8"
+        "server": "8.8.8.8",
+        "tls":{"server_name":"dns.google"}
       },
       {
         "type": "https",
