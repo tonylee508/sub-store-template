@@ -69,6 +69,7 @@
         "domain": [
           "scp-store.lightingdesignh.dpdns.org"
         ],
+        "domain_suffix": ["local"],
         "server": "local"
       },
       {
@@ -574,6 +575,10 @@
         ],
         "action": "hijack-dns"
       },
+         {
+            "domain_suffix": ["local"],
+            "outbound": "DIRECT"
+          },
       {
             "domain_suffix": [
             "sidestore.io",
